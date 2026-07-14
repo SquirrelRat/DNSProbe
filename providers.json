@@ -1,0 +1,312 @@
+[
+  {
+    "name": "Cloudflare",
+    "primary": "1.1.1.1",
+    "secondary": "1.0.0.1",
+    "description": "One of the fastest public DNS resolvers with a strong commitment to privacy. All query logs are deleted within 24 hours and no personal data is ever sold to advertisers.",
+    "pros": [
+      "Ultra-fast resolution times globally",
+      "Strong privacy policy with no data selling",
+      "Free for all users",
+      "Supports DNS over HTTPS and TLS"
+    ],
+    "cons": [
+      "Limited parental controls on free version",
+      "No built-in content filtering options"
+    ],
+    "categories": ["speed", "privacy"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://cloudflare-dns.com/dns-query",
+    "website": "https://1.1.1.1"
+  },
+  {
+    "name": "Google Public DNS",
+    "primary": "8.8.8.8",
+    "secondary": "8.8.4.4",
+    "description": "Google's DNS service backed by massive global infrastructure for near-perfect reliability and consistent speed. One of the most widely used alternatives to ISP DNS.",
+    "pros": [
+      "Highly reliable with global anycast network",
+      "Fast and consistent performance",
+      "Supports DNSSEC validation",
+      "Well-documented and maintained"
+    ],
+    "cons": [
+      "Logs query data for performance analytics",
+      "Privacy concerns around data collection by Google"
+    ],
+    "categories": ["speed", "reliability"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://dns.google/dns-query",
+    "website": "https://developers.google.com/speed/public-dns"
+  },
+  {
+    "name": "Quad9",
+    "primary": "9.9.9.9",
+    "secondary": "149.112.112.112",
+    "description": "Security-focused DNS resolver that automatically blocks known malicious domains using threat intelligence from multiple cybersecurity organizations.",
+    "pros": [
+      "Automatic malware and phishing domain blocking",
+      "Strong privacy protection — no data collection",
+      "Operated by non-profit foundation",
+      "DNSSEC validation by default"
+    ],
+    "cons": [
+      "Slightly higher latency than Cloudflare on some networks",
+      "Blocking may occasionally flag false positives"
+    ],
+    "categories": ["security", "privacy"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://dns.quad9.net/dns-query",
+    "website": "https://www.quad9.net"
+  },
+  {
+    "name": "OpenDNS",
+    "primary": "208.67.222.222",
+    "secondary": "208.67.220.220",
+    "description": "Cisco-owned DNS service with advanced content filtering and anti-phishing capabilities. Popular in families and businesses for its customizable filtering policies.",
+    "pros": [
+      "Excellent content filtering and parental controls",
+      "Built-in anti-phishing protection",
+      "Highly reliable infrastructure from Cisco"
+    ],
+    "cons": [
+      "Advanced filtering features require paid subscription",
+      "Less privacy-focused than competitors like Quad9"
+    ],
+    "categories": ["security", "parental"],
+    "supports_doh": true,
+    "supports_dot": false,
+    "doh_url": "https://doh.opendns.com/dns-query",
+    "website": "https://www.opendns.com"
+  },
+  {
+    "name": "AdGuard DNS",
+    "primary": "94.140.14.14",
+    "secondary": "94.140.15.15",
+    "description": "DNS resolver with built-in ad blocking and tracker prevention at the network level. No browser extensions needed — blocks ads across all devices on the network.",
+    "pros": [
+      "Blocks ads and trackers system-wide",
+      "Privacy-respecting with no logging",
+      "Multiple filtering profiles available",
+      "Free for personal use"
+    ],
+    "cons": [
+      "May block some legitimate content or cause false positives",
+      "Slightly slower than unfiltered DNS resolvers"
+    ],
+    "categories": ["privacy", "ad-blocking"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://dns.adguard-dns.com/dns-query",
+    "website": "https://adguard.com/en/adguard-dns/overview.html"
+  },
+  {
+    "name": "Comodo Secure DNS",
+    "primary": "8.26.56.26",
+    "secondary": "8.20.247.20",
+    "description": "Security-oriented DNS from the cybersecurity company Comodo. Focuses on blocking phishing sites, malware domains, and other online threats at the DNS level.",
+    "pros": [
+      "Strong anti-phishing and anti-malware protection",
+      "Simple to configure with no software install needed",
+      "Free for all users"
+    ],
+    "cons": [
+      "Slower performance compared to major providers",
+      "Less transparent privacy policy",
+      "Fewer server locations globally"
+    ],
+    "categories": ["security"],
+    "supports_doh": false,
+    "supports_dot": false,
+    "website": "https://www.comodo.com/secure-dns"
+  },
+  {
+    "name": "DNS.WATCH",
+    "primary": "84.200.69.80",
+    "secondary": "84.200.70.40",
+    "description": "Minimalist DNS service focused on absolute neutrality and privacy. No filtering, no redirection, no data collection — just pure DNS resolution.",
+    "pros": [
+      "Total neutrality — no content filtering or blocking",
+      "No logging or data collection whatsoever",
+      "Privacy-first approach trusted by activists"
+    ],
+    "cons": [
+      "No security filtering or malware blocking",
+      "Slower than major providers on many networks",
+      "Limited infrastructure with fewer nodes"
+    ],
+    "categories": ["privacy", "neutrality"],
+    "supports_doh": false,
+    "supports_dot": false,
+    "website": "https://dns.watch"
+  },
+  {
+    "name": "Verisign Public DNS",
+    "primary": "64.6.64.6",
+    "secondary": "64.6.65.6",
+    "description": "DNS service from Verisign, one of the internet's original infrastructure companies. Designed for stability, reliability, and user privacy.",
+    "pros": [
+      "Long-term stability from internet infrastructure veteran",
+      "Privacy-respecting with clear policies",
+      "No query data sold or used for advertising"
+    ],
+    "cons": [
+      "Slower than Cloudflare or Google on most connections",
+      "Fewer features and no configurable filtering"
+    ],
+    "categories": ["stability", "privacy"],
+    "supports_doh": false,
+    "supports_dot": false,
+    "website": "https://www.verisign.com/en_US/security-services/public-dns/index.xhtml"
+  },
+  {
+    "name": "CleanBrowsing",
+    "primary": "185.228.168.9",
+    "secondary": "185.228.169.9",
+    "description": "Family-friendly DNS service with multiple filtering tiers including family-safe, adult-only, and security-only profiles to protect children from inappropriate content.",
+    "pros": [
+      "Excellent parental controls with multiple filtering levels",
+      "Blocks adult content and malicious sites",
+      "Free family filter tier available",
+      "Easy to set up on routers and devices"
+    ],
+    "cons": [
+      "Overly restrictive for standard adult use",
+      "Some legitimate sites may be blocked",
+      "Free tier has limited customization"
+    ],
+    "categories": ["parental", "security"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://doh.cleanbrowsing.org/doh/family-filter/",
+    "website": "https://cleanbrowsing.org"
+  },
+  {
+    "name": "Control D",
+    "primary": "76.76.2.0",
+    "secondary": "76.76.10.0",
+    "description": "Modern, customizable DNS service that lets you create your own filtering policies. Block social media, ads, malware, or anything else with simple toggles.",
+    "pros": [
+      "Highly customizable with granular filtering rules",
+      "Blocks ads, trackers, malware, and distractions",
+      "No-logs policy for privacy"
+    ],
+    "cons": [
+      "Free tier has limited customization options",
+      "Requires account setup for advanced features"
+    ],
+    "categories": ["privacy", "customization"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://dns.controld.com/dns-query",
+    "website": "https://controld.com"
+  },
+  {
+    "name": "NextDNS",
+    "primary": "",
+    "secondary": "",
+    "description": "Next-generation DNS platform with extensive customization via web dashboard. Create per-device filtering policies, view analytics, and block threats with detailed logging.",
+    "pros": [
+      "Extremely customizable with detailed dashboard",
+      "Blocks ads, trackers, malware, and more",
+      "Per-device filtering policies",
+      "Detailed analytics and logs"
+    ],
+    "cons": [
+      "Free version limited to 300,000 queries per month",
+      "Requires account for full features",
+      "IP addresses vary per account"
+    ],
+    "categories": ["customization", "privacy"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://dns.nextdns.io",
+    "website": "https://nextdns.io"
+  },
+  {
+    "name": "SafeSurfer",
+    "primary": "104.155.237.225",
+    "secondary": "104.155.238.225",
+    "description": "DNS filtering service designed for families and schools to block adult content, violence, and other inappropriate material across the entire network.",
+    "pros": [
+      "Strong content filtering for families",
+      "Blocks adult content and violence",
+      "Simple setup on routers and devices"
+    ],
+    "cons": [
+      "Limited server locations",
+      "No encrypted DNS support",
+      "Less well-known with smaller community"
+    ],
+    "categories": ["parental", "security"],
+    "supports_doh": false,
+    "supports_dot": false,
+    "website": "https://safesurfer.io"
+  },
+  {
+    "name": "Alternate DNS",
+    "primary": "76.76.19.19",
+    "secondary": "76.223.122.150",
+    "description": "Privacy-focused DNS service with a strict no-logging policy. Emphasizes user privacy and does not track, log, or sell browsing data.",
+    "pros": [
+      "Strict no-logging policy",
+      "No data collection or tracking",
+      "Free for personal use"
+    ],
+    "cons": [
+      "No content filtering or security blocking",
+      "Fewer servers and slower than larger providers",
+      "No encrypted DNS support"
+    ],
+    "categories": ["privacy", "no-logging"],
+    "supports_doh": false,
+    "supports_dot": false,
+    "website": "https://alternate-dns.com"
+  },
+  {
+    "name": "Mullvad DNS",
+    "primary": "194.242.2.2",
+    "secondary": "194.242.2.3",
+    "description": "DNS service from the privacy-focused VPN provider Mullvad. Blocks ads, trackers, and malware while maintaining a strict no-logging policy.",
+    "pros": [
+      "Blocks ads, trackers, and malware",
+      "Strict no-logging policy",
+      "Operated by a privacy-focused company",
+      "Supports encrypted DNS"
+    ],
+    "cons": [
+      "European servers only — higher latency outside Europe",
+      "Limited customization compared to other providers"
+    ],
+    "categories": ["privacy", "anti-tracker"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://dns.mullvad.net/dns-query",
+    "website": "https://mullvad.net/en/help/dns-over-https-and-dns-over-tls"
+  },
+  {
+    "name": "CIRA Canadian Shield",
+    "primary": "149.112.121.20",
+    "secondary": "149.112.122.20",
+    "description": "DNS service from the Canadian Internet Registration Authority. Offers privacy protection, security blocking, and Canadian data sovereignty guarantees.",
+    "pros": [
+      "Privacy-focused with Canadian data sovereignty",
+      "Three tiers: private, protected, and family",
+      "Malware and phishing blocking on protected tier",
+      "Free for all users"
+    ],
+    "cons": [
+      "Canadian infrastructure only — higher latency outside Canada",
+      "Less known internationally",
+      "Limited server locations"
+    ],
+    "categories": ["privacy", "security"],
+    "supports_doh": true,
+    "supports_dot": true,
+    "doh_url": "https://dns.cloudflare.com/dns-query",
+    "website": "https://www.cira.ca/cybersecurity-services/canadian-shield"
+  }
+]

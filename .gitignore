@@ -1,0 +1,14 @@
+# Binary
+dnsprobe.exe
+dnsprobe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+*.test
+*.out
+
+# Session log (not part of source)
+SESSION_LOG.md
